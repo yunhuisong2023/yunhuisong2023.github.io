@@ -6,24 +6,24 @@
 
 ## 首页
 
-- [与辉同乐 · 首页索引](https://yike0612-eng.github.io/content/home.md): 自我介绍与四个栏目的说明
+- [与辉同乐 · 首页索引](https://yunhuisong2023.github.io/content/home.md): 自我介绍与四个栏目的说明
 
 ## 随感
 
-- [随感 · 开篇](https://yike0612-eng.github.io/content/suigan-kaipian.md): 生活里的小事、路上的念头
+- [随感 · 开篇](https://yunhuisong2023.github.io/content/suigan-kaipian.md): 生活里的小事、路上的念头
 
 ## 教学思想卡
 
-- [教学思想卡 · 开篇](https://yike0612-eng.github.io/content/sixiang-kaipian.md): 一课一得，一卡一念
+- [教学思想卡 · 开篇](https://yunhuisong2023.github.io/content/sixiang-kaipian.md): 一课一得，一卡一念
 
 ## 课堂手记
 
-- [课堂手记 · 开篇](https://yike0612-eng.github.io/content/ketang-kaipian.md): 机房实况、学生原话、失败细节
+- [课堂手记 · 开篇](https://yunhuisong2023.github.io/content/ketang-kaipian.md): 机房实况、学生原话、失败细节
 
 ## 读书记
 
-- [读书记 · 开篇](https://yike0612-eng.github.io/content/dushu-kaipian.md): 读过的书，留一句话也好
+- [读书记 · 开篇](https://yunhuisong2023.github.io/content/dushu-kaipian.md): 读过的书，留一句话也好
 
 ## 目录数据
 
-- [content/index.json](https://yike0612-eng.github.io/content/index.json): 全部文章的 slug、标题、栏目、日期与标签；原文地址为 /content/<slug>.md
+- [content/index.json](https://yunhuisong2023.github.io/content/index.json): 全部文章的 slug、标题、栏目、日期与标签；原文地址为 /content/<slug>.md
